@@ -18,7 +18,7 @@ func TestGetAPIKey(t *testing.T) {
 		{name: "authHeader not set", val: "", want: "", wantError: "no authorization header included"},
 		{name: "malformed authHeader", val: "Wrong 0", want: "", wantError: "malformed authorization header"},
 		{name: "no key", val: "ApiKey", want: "", wantError: "malformed authorization header"},
-		{name: "normal authHeader", val: "ApiiKey 0123", want: "0123", wantError: ""},
+		{name: "normal authHeader", val: "ApiKey 0123", want: "0123", wantError: ""},
 	}
 
 	for _, tt := range tests {
